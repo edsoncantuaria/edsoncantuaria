@@ -1,0 +1,27 @@
+# Copy to .github/workflows/ci.yml. Replace the install/lint/test steps with the
+# project's real commands; the README "How to test" section must show the same ones.
+# No continue-on-error: a badge may only be shown while this job is honest.
+name: ci
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # - uses: actions/setup-node@v4   (or setup-python, setup-go, ...)
+      - name: Install
+        run: echo "replace with the install command"
+      - name: Lint
+        run: echo "replace with the lint command"
+      - name: Test
+        run: echo "replace with the test command"
+      - name: README follows the template
+        run: sh scripts/check-readme.sh README.md
