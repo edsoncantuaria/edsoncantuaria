@@ -1,0 +1,6 @@
+{
+  "desktop": { "width": 1440, "height": 900, "deviceScaleFactor": 1, "isMobile": false, "hasTouch": false },
+  "mobile": { "width": 390, "height": 844, "deviceScaleFactor": 1, "isMobile": true, "hasTouch": true },
+  "phone": { "width": 360, "height": 800, "deviceScaleFactor": 3, "isMobile": true, "hasTouch": true },
+  "social": { "width": 1280, "height": 640, "deviceScaleFactor": 1, "isMobile": false, "hasTouch": false }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kit-capturas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prints e GIFs consistentes via Playwright",
+  "scripts": {
+    "capture": "node scripts/capture.mjs",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
