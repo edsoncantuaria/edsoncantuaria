@@ -117,6 +117,14 @@ Design bonito e fácil de usar vem de processo, não de sorte. Todo projeto faz 
 ### Stitch via MCP (opcional; instalado na máquina do Edson em 2026-12-03)
 O Stitch tem MCP remoto hospedado pelo Google (documentação oficial em `stitch.google.com/docs/mcp/setup`). **Não verifiquei a documentação oficial** (a página é renderizada por JavaScript); a forma descrita em guias de terceiros é: criar uma API key nas configurações do Stitch e adicionar o servidor HTTP `https://stitch.googleapis.com/mcp` ao cliente MCP do editor/terminal com a chave no cabeçalho `X-Goog-Api-Key`, escopo de usuário. Na máquina do Edson o servidor já está configurado e conecta (`/mcp` mostra `stitch`); as ferramentas aparecem em sessões novas. A chave é do Edson e **nunca** entra em repositório, issue ou chat.
 
+### Design system e cores gerados pelo Stitch (a partir do 3º projeto)
+Decisão do Edson (2026-12-03): nos próximos projetos, **o Stitch gera o design system e a paleta** e o orquestrador escolhe a melhor opção. Fluxo:
+1. Escrever um briefing curto de identidade (pessoa-alvo, tom, 3 adjetivos, o que evitar, referências da pesquisa) e gerar **3 propostas** de design system/paleta no Stitch (`create_design_system`, `generate_variants` ou projetos paralelos), uma por direção (ex.: sóbria, calorosa, editorial).
+2. Aplicar as 3 à mesma tela-chave e comparar lado a lado (contraste AA, hierarquia, legibilidade de números, personalidade, distância do visual genérico).
+3. O **orquestrador escolhe a melhor** e registra em `docs/identidade.md` a escolhida, as descartadas e o porquê.
+4. Converter o design system escolhido para `design/tokens.json` (Parte B) e checar contraste com ferramenta; ajustar o que o gerador errou (ex.: `primary-text` separado de `primary`). O Stitch define a direção; o repositório mantém a fonte da verdade.
+5. A logo (B6) segue o design system escolhido.
+
 ### Portão
 `docs/referencias.md` com >= 5 referências e o que foi aproveitado, checklist de heurísticas respondido por jornada, rascunho de tela (se houver) e resultado do teste de uso. Falta de pesquisa ou de teste reprova "Experiência".
 
