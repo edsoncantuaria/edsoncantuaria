@@ -107,7 +107,7 @@ Design bonito e fácil de usar vem de processo, não de sorte. Todo projeto faz 
 5. **Teste com gente de verdade antes de aprovar:** 3 pessoas fazendo a tarefa principal sem ajuda; anotar onde travaram e o que mudou. Se não houver pessoas, simular com o roteiro "primeiro uso em menos de 2 minutos" e registrar o resultado.
 
 ### Stitch via MCP (opcional, ainda não instalado)
-O Stitch tem MCP remoto hospedado pelo Google (documentação oficial em `stitch.google.com/docs/mcp/setup`). **Não verifiquei a documentação oficial** (a página é renderizada por JavaScript); a forma descrita em guias de terceiros é: criar uma API key nas configurações do Stitch e adicionar o servidor HTTP `https://stitch.googleapis.com/mcp` ao Claude Code com a chave no cabeçalho `X-Goog-Api-Key`, escopo de usuário. A chave é do Edson e **nunca** entra em repositório, issue ou chat.
+O Stitch tem MCP remoto hospedado pelo Google (documentação oficial em `stitch.google.com/docs/mcp/setup`). **Não verifiquei a documentação oficial** (a página é renderizada por JavaScript); a forma descrita em guias de terceiros é: criar uma API key nas configurações do Stitch e adicionar o servidor HTTP `https://stitch.googleapis.com/mcp` ao cliente MCP do editor/terminal com a chave no cabeçalho `X-Goog-Api-Key`, escopo de usuário. A chave é do Edson e **nunca** entra em repositório, issue ou chat.
 
 ### Portão
 `docs/referencias.md` com >= 5 referências e o que foi aproveitado, checklist de heurísticas respondido por jornada, rascunho de tela (se houver) e resultado do teste de uso. Falta de pesquisa ou de teste reprova "Experiência".
