@@ -12,9 +12,11 @@ Feedback do Edson em 2026-12-02: os apps não podem ser simples. Cada projeto pr
 7. **Segurança**: validação na borda, rate limit, CSRF/headers, hash de senha, segredos só do ambiente, sem enumeração de usuários, autorização por recurso.
 8. **Qualidade**: unit + integração + e2e (Playwright) cobrindo as jornadas, CI verde, lint/typecheck, `/health`, logs estruturados, acessibilidade (teclado, contraste), responsivo.
 9. **Documentação de engenharia**: `docs/arquitetura.md` (diagrama, módulos, fluxo de dados), ADRs (`docs/decisoes.md`), modelo de dados, runbook de deploy e de falhas, roadmap honesto do que falta.
-10. **Visual anti-slop** com direção própria da issue, prints e GIF reais das jornadas.
+10. **Visual no padrão AestheticFlow** (ver `padrao-visual-e-uso-real.md`): tokens, tipografia, landing de apresentação e prints/GIF reais das jornadas. Sistema de **uso real**: pessoa-alvo concreta, jornada em verbos, motivo para voltar.
 
 ## Nota
+**Padrão v3 (2026-12-03):** vale também `padrao-visual-e-uso-real.md`; aprovação exige ainda acabamento visual >= 9,0.
+
 O relatório ganha o critério **Profundidade de produto** (jornadas, regras, permissões, operação). Aprovado só com nota final >= 9,3 **e** profundidade >= 9,0.
 
 ## Limites do host de demo
