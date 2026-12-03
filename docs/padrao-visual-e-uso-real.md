@@ -66,6 +66,14 @@ Todo projeto tem uma **logo simples e marcante**, desenhada para o produto (não
 - **Regras:** no máximo 2 cores, sem gradiente obrigatório, sem sombra ou efeito, contraste AA sobre o fundo, tipografia da própria família do projeto, área de respiro definida. Sem logo de banco de imagens e sem imagem gerada por IA.
 - **Processo:** 3 caminhos explorados em `docs/identidade.md` (rascunho rápido de cada), 1 escolhido com justificativa e teste em tamanho pequeno e em preto e branco.
 
+### B7. Nome do produto em projetos com mais de um idioma
+Quando o projeto tem i18n (PT e EN, ou mais), **o nome do app tem que funcionar nos dois idiomas**, não só em um.
+- **Teste obrigatório:** pronúncia natural para quem fala PT e para quem fala EN; sem significado ruim, vulgar ou engraçado sem querer em nenhum dos idiomas (conferir em dicionário e busca); ortografia sem acento nem cedilha; curto (até 8 letras ideal), fácil de digitar e de lembrar.
+- **Neutro de idioma:** nome inventado ou palavra que existe igual nos dois idiomas é melhor que gíria ou expressão de um só (ex.: expressão coloquial em português perde sentido para quem lê em inglês). A tagline e a descrição é que se traduzem.
+- **Disponibilidade:** checar nome livre para repositório, domínio/subdomínio em edsondev.com.br, handle e busca na loja (se houver app). Registrar em `docs/identidade.md`: 3 candidatos, como cada um soa/significa em PT e EN, e o escolhido com justificativa.
+- Projetos 100% pt-BR (grupo B) podem ter nome em português, mas evitar nome que seja ruim se o produto virar internacional.
+- A logo (B6) e o domínio seguem o nome escolhido.
+
 ## Parte C. Tela de apresentação (landing) no estilo agendaf.com.br
 
 Cada projeto tem uma landing própria (`/`) com a mesma direção do AestheticFlow: página de produto, grande, com **prints reais** do próprio sistema.
@@ -99,6 +107,7 @@ Regras de imagem: **prints reais** do sistema rodando (kit `capturas.md`, Playwr
 | Landing | Seções escolhidas do repertório (mínimo: hero, prints reais, CTA; omissões justificadas); Lighthouse mobile >= 95 também na landing |
 | Experiência | Revisão de UX por jornada (primeiro uso, tarefa frequente, erro, vazio) com nota; nenhuma tela "crua"; comparação com o AestheticFlow em acabamento |
 | Comparação | `docs/relatorio.md` traz lado a lado a landing e 3 telas do projeto vs. agendaf.com.br, com nota honesta de 0 a 10 em "acabamento visual" (meta >= 9,0) |
+| Nome | Em projeto com i18n: nome testado em PT e EN (significado, pronúncia, disponibilidade), 3 candidatos e justificativa em `docs/identidade.md` |
 | Logo | `design/logo/` com SVG (símbolo e nome, claro/escuro, monocromática), favicon, ícones PWA e OG; conceito e 3 caminhos explorados em `docs/identidade.md`; legível em 16 px |
 | Copy | Glossário do projeto e checagem de copy sem ocorrências |
 
