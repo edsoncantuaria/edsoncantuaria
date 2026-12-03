@@ -59,6 +59,13 @@ Cada projeto tem **cor de marca própria**, mas a mesma gramática do AestheticF
 ### B5. Copy
 Segunda pessoa, curta, calorosa, verbo de ação ("Compartilhar link", não "Realizar compartilhamento"). **Sem jargão** (Dashboard, Webhook, Token, Tenant, Slug...). Sem emoji em botão ou instrução. Cada projeto cria seu glossário "não usar / usar" no README e roda uma checagem de copy no CI.
 
+### B6. Logo (obrigatória em todo projeto)
+Todo projeto tem uma **logo simples e marcante**, desenhada para o produto (não ícone de biblioteca com nome ao lado).
+- **Conceito em uma frase** ligado à função do produto; forma geométrica simples, que se reconhece em 16 px (favicon) e em 512 px.
+- **Entregáveis:** SVG vetorial limpo (símbolo e versão com nome), versão para fundo claro e escuro, monocromática, favicon e ícones PWA (192/512, maskable), imagem de compartilhamento (OG). Tudo em `design/logo/` e usado de verdade na landing, no app, no PDF/documentos e no README.
+- **Regras:** no máximo 2 cores, sem gradiente obrigatório, sem sombra ou efeito, contraste AA sobre o fundo, tipografia da própria família do projeto, área de respiro definida. Sem logo de banco de imagens e sem imagem gerada por IA.
+- **Processo:** 3 caminhos explorados em `docs/identidade.md` (rascunho rápido de cada), 1 escolhido com justificativa e teste em tamanho pequeno e em preto e branco.
+
 ## Parte C. Tela de apresentação (landing) no estilo agendaf.com.br
 
 Cada projeto tem uma landing própria (`/`) com a mesma direção do AestheticFlow: página de produto, grande, com **prints reais** do próprio sistema.
@@ -92,6 +99,7 @@ Regras de imagem: **prints reais** do sistema rodando (kit `capturas.md`, Playwr
 | Landing | Seções escolhidas do repertório (mínimo: hero, prints reais, CTA; omissões justificadas); Lighthouse mobile >= 95 também na landing |
 | Experiência | Revisão de UX por jornada (primeiro uso, tarefa frequente, erro, vazio) com nota; nenhuma tela "crua"; comparação com o AestheticFlow em acabamento |
 | Comparação | `docs/relatorio.md` traz lado a lado a landing e 3 telas do projeto vs. agendaf.com.br, com nota honesta de 0 a 10 em "acabamento visual" (meta >= 9,0) |
+| Logo | `design/logo/` com SVG (símbolo e nome, claro/escuro, monocromática), favicon, ícones PWA e OG; conceito e 3 caminhos explorados em `docs/identidade.md`; legível em 16 px |
 | Copy | Glossário do projeto e checagem de copy sem ocorrências |
 
 Aprovação: nota final >= 9,3, profundidade de produto >= 9,0 **e** acabamento visual >= 9,0.
