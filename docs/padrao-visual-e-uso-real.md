@@ -96,5 +96,21 @@ Regras de imagem: **prints reais** do sistema rodando (kit `capturas.md`, Playwr
 
 Aprovação: nota final >= 9,3, profundidade de produto >= 9,0 **e** acabamento visual >= 9,0.
 
+## Parte E. Processo de design: pesquisa, referência e prototipagem
+
+Design bonito e fácil de usar vem de processo, não de sorte. Todo projeto faz isto **antes** de implementar tela e registra em `docs/referencias.md`.
+
+1. **Pesquisa de referência (mínimo 5 produtos reais do mesmo domínio ou de fluxo parecido).** Fontes: [Mobbin](https://mobbin.com) e [Refero](https://refero.design) (telas e fluxos de apps reais), [Page Flows](https://pageflows.com) (jornadas completas: onboarding, checkout), [Land-book](https://land-book.com), [Godly](https://godly.website) e [Awwwards](https://www.awwwards.com) (landings), [Collect UI](https://collectui.com) (componentes). Planos pagos e limites mudam; conferir antes de assinar. Para cada referência anotar **o padrão aproveitado** (estrutura, ordem, hierarquia, microinteração) e **o que NÃO copiar**. Inspiração é estrutura e princípio; cópia de layout, texto ou identidade é proibida.
+2. **Heurísticas de usabilidade (checklist na revisão de UX):** as 10 heurísticas de Nielsen (visibilidade do estado, linguagem do usuário, controle e liberdade/desfazer, consistência, prevenção de erro, reconhecer em vez de lembrar, atalhos, minimalismo, mensagens de erro úteis, ajuda); [Laws of UX](https://lawsofux.com) (Fitts, Hick, Jakob, carga cognitiva); divulgação progressiva (mostrar o essencial e esconder o avançado); formulários curtos, com rótulo visível, validação em linha e teclado/máscara certos no celular; alvo de toque >= 44 px; uma ação principal por tela; WCAG 2.2 AA (contraste, foco visível, navegação por teclado).
+3. **Hierarquia e acabamento** (princípios de [Refactoring UI](https://www.refactoringui.com)): hierarquia por tamanho, peso e cor antes de bordas; escala de espaçamento fixa e espaço generoso; poucas cores com função; sombras em camadas; alinhar a uma grade; tipografia com no máximo 2 a 3 tamanhos por bloco.
+4. **Prototipar a tela antes do código.** Pode ser o **Google Stitch** (gera telas a partir de texto ou imagem e exporta HTML/imagem), Figma ou rascunho à mão. Regras para usar gerador: (a) o resultado é **rascunho**, nunca o produto final; (b) refazer com os tokens do projeto (Parte B), a copy do projeto (B5) e os estados vazio/erro/carregando; (c) conferir contra a lista de anti-slop (gradiente roxo genérico, cartões idênticos em grade, ícone em cima de todo título, texto de enchimento, emoji decorativo, depoimento inventado); (d) anexar o rascunho e o que mudou em `docs/referencias.md`.
+5. **Teste com gente de verdade antes de aprovar:** 3 pessoas fazendo a tarefa principal sem ajuda; anotar onde travaram e o que mudou. Se não houver pessoas, simular com o roteiro "primeiro uso em menos de 2 minutos" e registrar o resultado.
+
+### Stitch via MCP (opcional, ainda não instalado)
+O Stitch tem MCP remoto hospedado pelo Google (documentação oficial em `stitch.google.com/docs/mcp/setup`). **Não verifiquei a documentação oficial** (a página é renderizada por JavaScript); a forma descrita em guias de terceiros é: criar uma API key nas configurações do Stitch e adicionar o servidor HTTP `https://stitch.googleapis.com/mcp` ao Claude Code com a chave no cabeçalho `X-Goog-Api-Key`, escopo de usuário. A chave é do Edson e **nunca** entra em repositório, issue ou chat.
+
+### Portão
+`docs/referencias.md` com >= 5 referências e o que foi aproveitado, checklist de heurísticas respondido por jornada, rascunho de tela (se houver) e resultado do teste de uso. Falta de pesquisa ou de teste reprova "Experiência".
+
 ## Limites declarados desta pesquisa
 A leitura automática de agendaf.com.br devolveu o texto da página, não o CSS. Hex, fontes e escala vêm do `DESIGN.md` do repositório `agendamento`. Animações e espaçamentos da landing devem ser conferidos nas DevTools (aba Computed) na primeira implementação e anotados em `docs/decisoes.md`.
