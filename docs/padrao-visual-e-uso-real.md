@@ -6,6 +6,9 @@ Este padrão **soma** ao `padrao-produto-real.md` (10 critérios + portões prem
 
 Fontes: `DESIGN.md`, `design/tokens.json` e `AGENTS.md` do repositório `agendamento` (referência de sistema visual e de tom) e leitura de https://agendaf.com.br (estrutura da landing).
 
+## Princípio permanente: acabamento e experiência de uso espetaculares
+Decisão complementar do Edson (2026-12-03): o sistema tem que ser **usável e bonito, como o próprio AestheticFlow**, que parece um app premium mesmo quando a função é simples. Layout, acabamento e experiência de uso são levados em conta **em toda decisão, em todo projeto e em toda tela**, não só na landing. Função simples não é desculpa para tela crua: ritmo, hierarquia, espaçamento, microinterações, estados e copy recebem o mesmo cuidado. Na revisão, uma tela funcional mas sem acabamento conta como **defeito**, não como detalhe.
+
 ## Parte A. Sistema de uso real
 
 Antes de escrever código, o README/`docs/produto.md` responde, em uma página:
@@ -60,7 +63,9 @@ Segunda pessoa, curta, calorosa, verbo de ação ("Compartilhar link", não "Rea
 
 Cada projeto tem uma landing própria (`/`) com a mesma direção do AestheticFlow: página de produto, grande, com **prints reais** do próprio sistema.
 
-Ordem das seções (adaptar o conteúdo, manter a gramática):
+**As seções abaixo são um repertório, não uma lista obrigatória.** Cada projeto escolhe as que servem ao seu produto, na ordem que conta melhor a história, e registra em `docs/decisoes.md` o que omitiu e por quê. O que não é negociável: hero com promessa concreta, prints reais do sistema, CTA claro, o mesmo sistema visual do produto e acabamento no nível do agendaf.com.br.
+
+Repertório de seções (adaptar o conteúdo, manter a gramática):
 
 1. **Cabeçalho** enxuto: logo, âncoras (Como funciona, Para quem, Testar), Entrar e botão principal em pílula.
 2. **Hero**: H1 que diz *para quem* e *o quê* ("A agenda estética online de quem atende sozinha"), uma frase de apoio ("Você atende. O app cuida do resto."), botão principal com benefício concreto, botão secundário "Veja como funciona", linha de confiança ("sem cartão", "sem cadastro para testar").
@@ -84,7 +89,8 @@ Regras de imagem: **prints reais** do sistema rodando (kit `capturas.md`, Playwr
 |---|---|
 | Uso real | `docs/produto.md` com pessoa-alvo, jornada em verbos, primeiro uso e retorno no dia 30; teste de reprovação da Parte A respondido |
 | Sistema visual | `design/tokens.json` + gerador + checagem no CI; lint barra cor/cinza/raio soltos; claro/escuro testados; uma família tipográfica |
-| Landing | Seções 1 a 13 (as que se aplicam, justificar as omitidas); prints reais; Lighthouse mobile >= 95 também na landing |
+| Landing | Seções escolhidas do repertório (mínimo: hero, prints reais, CTA; omissões justificadas); Lighthouse mobile >= 95 também na landing |
+| Experiência | Revisão de UX por jornada (primeiro uso, tarefa frequente, erro, vazio) com nota; nenhuma tela "crua"; comparação com o AestheticFlow em acabamento |
 | Comparação | `docs/relatorio.md` traz lado a lado a landing e 3 telas do projeto vs. agendaf.com.br, com nota honesta de 0 a 10 em "acabamento visual" (meta >= 9,0) |
 | Copy | Glossário do projeto e checagem de copy sem ocorrências |
 
