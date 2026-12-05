@@ -5,112 +5,182 @@
 <br/>
 
 # Edson Cantuaria
-### Full-stack Developer · Mestre de Masmorras 🐉
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=21&pause=1200&color=E9D8A6&center=true&vCenter=true&width=620&lines=Programador+full-stack;Construo+agentes+de+IA%2C+n%C3%A3o+autocomplete;Mestre+de+D%26D+nas+horas+vagas)](https://git.io/typing-svg)
+### Desenvolvedor full-stack · Mestre de D&D
 
-<a href="https://www.linkedin.com/in/edson-cantuaria"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:edsoncantuaria@outlook.com"><img src="https://img.shields.io/badge/Email-edsoncantuaria%40outlook.com-6b21a8?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=edsoncantuaria&label=Visualiza%C3%A7%C3%B5es&color=6b21a8&style=flat-square" alt="views" />
+**Sistema web no ar, aplicativo, cobrança e automação para pequenos negócios e empresas: eu construo de ponta a ponta, do banco ao deploy, com teste.**
 
-<br/><br/>
+[![Site](https://img.shields.io/badge/edsondev.com.br-6b21a8?style=flat-square)](https://edsondev.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Edson%20Cantuaria-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edson-cantuaria)
+[![E-mail](https://img.shields.io/badge/E--mail-edsoncantuaria%40outlook.com-6b21a8?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:edsoncantuaria@outlook.com)
 
-<img src="https://skillicons.dev/icons?i=ts,js,php,py,rust,react,nextjs,laravel,nodejs,tailwind,postgres,mysql,sqlite,firebase&theme=dark" alt="stack" />
+<br/>
+
+**Vamos conversar sobre o seu projeto?** Entre em **[edsondev.com.br](https://edsondev.com.br)**
 
 </div>
 
 <br/>
 
-## 🎲 Ficha de personagem
+**In short:** Full-stack developer, freelancing for about three years. I design, build and run complete products
+for small businesses and teams: web systems, Android and desktop apps, payment integrations and automations, from
+database to deploy, with automated tests. My commercial product AestheticFlow runs in production, and the showcase
+below has one working example for each kind of job. Dungeon Master in my spare time.
 
-| | |
-|---|---|
-| **Classe** | Full-stack Developer |
-| **Arma principal** | TypeScript · React/Next.js · Node.js |
-| **Escola de magia** | IA generativa aplicada como *agente* — Mestre de Jogo, orquestrador de código, não autocomplete |
-| **Campanha ativa** | D&D 5ª Edição — Mestre de Masmorras nas horas vagas |
-| **Guilda** | Autônomo — produtos comerciais sob encomenda (ex-Illimitar: Dev & QA) |
+## Quem eu sou
 
-<br/>
+Sou desenvolvedor full-stack e trabalho como freelancer há cerca de 3 anos, construindo produtos próprios e
+sistemas sob encomenda. Antes disso, passei pelo suporte técnico e pelo desenvolvimento e QA do ERP de varejo de
+uma empresa, em PHP.
 
-## 🏰 Onde atuo
+O que eu gosto de construir é sistema de uso real: aquele que o dono do negócio abre todo dia para trabalhar.
+Cada projeto da vitrine abaixo nasceu de uma rotina concreta (cobrar, passar o caixa, abrir uma ordem de serviço,
+receber aluguel, não perder o prazo do MEI) e vem com a regra de negócio validada, coberta por teste automatizado
+e explicada no README.
 
-**Autônomo** *(atual)* — Desenvolvo produtos comerciais completos de ponta a ponta sob
-encomenda (veja abaixo).
+**O que os meus repositórios mostram que eu uso:**
 
-**Illimitar — Dev & QA** *(experiência anterior)* — Features e automações para os
-sistemas legados em **PHP** do ERP de varejo de moda da empresa, vindo do suporte
-técnico. Entre outras entregas:
+- **TypeScript e JavaScript** — Node.js, React, Next.js, Fastify, NestJS, Vite e Tailwind CSS
+- **PHP** — Laravel 13 com Blade, PHPUnit e análise estática
+- **Rust** — aplicativos de desktop com iced e ferramentas de linha de comando
+- **Kotlin** — Android nativo com Jetpack Compose
+- **Dart e Python** — Flutter para app mobile; SDKs e testes em Python
+- **Dados e infraestrutura** — SQLite, PostgreSQL, Docker, Cloudflare Workers, GitHub Actions e Linux
 
-- CI/CD e uma rotina de IA completa no fluxo de desenvolvimento
-- Code reviewer automatizado com IA (estilo Bugbot) rodando nos PRs
-- Sistema de atendimento estilo Chatwoot, integrado com **WAHA** (WhatsApp) e IA
-- Integração com **Jira**: abertura de tarefas via IA, acompanhamento e rastreio
-- Bugfix e manutenção geral dos sistemas legados
+Nas horas vagas sou Mestre de D&D, e boa parte dos meus projetos pessoais nasceu da mesa.
 
-<br/>
+## O que eu entrego
 
-## 🏅 Conquistas Google Developer
+| Serviço | O que você recebe | Onde eu já entreguei |
+|---|---|---|
+| **Sistema web sob medida** | Painel de gestão, SaaS ou PWA com login, cadastro, relatório e exportação, pronto para usar no navegador e no celular | P.O.S., Quita, Brio, Comandê, Bancada, Zelo e Dia 20 (código público) e AestheticFlow (em produção) |
+| **Aplicativo** | Android nativo em Kotlin, app multiplataforma em React Native ou Flutter, e desktop em Rust | Portaria, Fairshare, Ticktape e Probe |
+| **Integração de pagamento** | Pix por QR Code, cartão, maquininha, boleto e assinatura, com webhook assinado e conferência do valor que chegou | Mercado Pago e Stripe no AestheticFlow (em produção); Pix no Quita e no P.O.S.; boleto via Asaas no Brio |
+| **Automação e integração** | WhatsApp, API REST documentada em OpenAPI, webhook assinado, rotina agendada e leitura de extrato, XML de NF-e e banco Access | Hookline, iamlive, Travessia, Dia 20, Quita, P.O.S. e AestheticFlow (WhatsApp) |
+| **Migração de dado legado** | Leitura de banco Microsoft Access antigo, carga validada e trilha de auditoria do que entrou e do que foi rejeitado | Travessia e Gileade |
+| **Entrega de ponta a ponta** | Modelagem do banco, back-end, front-end e testes automatizados, com integração contínua e documentação | Todos os projetos da vitrine |
 
-<a href="https://developers.google.com/profile/badges/codelabs/first-codelab"><img src="https://developers.google.com/static/profile/badges/codelabs/first-codelab/badge.svg" width="80" alt="Codelab Completed" /></a>
-<a href="https://developers.google.com/profile/badges/community/get-certified"><img src="https://developers.google.com/static/profile/badges/community/get-certified/badge.svg" width="80" alt="GEAR Get Certified" /></a>
-<a href="https://developers.google.com/profile/badges/community/gear"><img src="https://developers.google.com/static/profile/badges/community/gear/badge.svg" width="80" alt="Gemini Enterprise Agent Ready" /></a>
+No Quita e no P.O.S. a chave Pix é fictícia e nenhum dinheiro real se move: são demonstrações. No Brio, o Asaas
+está implementado e coberto por testes; a emissão contra o ambiente do Asaas ainda não foi validada. O pagamento em
+produção está no AestheticFlow.
 
-<br/>
+## Vitrine de projetos
 
-## 💼 Produtos comerciais
+Cada projeto abaixo é um produto que roda de ponta a ponta, com o código público e um README que mostra o que ele
+valida. As demonstrações vão entrar no ar uma a uma, em um subdomínio próprio para cada projeto
+(`<projeto>.edsondev.com.br`), e serão anunciadas em [edsondev.com.br](https://edsondev.com.br). **Hoje nenhuma
+está no ar: onde está escrito "em breve" ainda não existe link.** Até lá, o GIF e as capturas de tela ficam no
+README de cada repositório.
 
-Produtos que desenvolvo e entrego de ponta a ponta para clientes — código fechado,
-mas seguem em produção real.
+### Sistemas web
+
+| Projeto | O que é | Stack | Código | Demo |
+|---|---|---|---|---|
+| **P.O.S.** | Caixa, venda rápida, estoque e recibo para loja pequena, com fila offline | Laravel 13, PHP, SQLite | [caixa-pdv](https://github.com/edsoncantuaria/caixa-pdv) | em breve |
+| **Quita** | Cobrança Pix com QR Code e conferência do valor que chegou, para MEI e autônomo | Laravel 13, PHP, SQLite | [cobranca-pix](https://github.com/edsoncantuaria/cobranca-pix) | em breve |
+| **Brio** | Proposta comercial com link público, PDF A4, assinatura e cobrança por boleto | Next.js 16, React, TypeScript, SQLite | [proposta-pdf](https://github.com/edsoncantuaria/proposta-pdf) | em breve |
+| **Comandê** | Cardápio por QR Code e cozinha ao vivo, para lanchonete, padaria e food truck | Fastify, WebSocket, React, TypeScript | [comande](https://github.com/edsoncantuaria/comande) | em breve |
+| **Bancada** | Ordens de serviço para assistência técnica, com orçamento aprovado por link | Laravel 13, PHP, SQLite | [bancada](https://github.com/edsoncantuaria/bancada) | em breve |
+| **Zelo** | Controle de aluguéis para locador pessoa física, com recibo em PDF | Laravel 13, PHP, SQLite | [zelo](https://github.com/edsoncantuaria/zelo) | em breve |
+| **Dia 20** | Calendário de prazos do MEI, com faturamento e limite anual | Laravel 13, PHP, SQLite | [dia20](https://github.com/edsoncantuaria/dia20) | em breve |
+| **Hookline** | Entrega de webhooks assinados com nova tentativa automática, log e reenvio, mais conectores e SDKs | Fastify, React, TypeScript, Python | [hookline](https://github.com/edsoncantuaria/hookline) | em breve |
+| **Travessia** | Migração de banco Microsoft Access para a web, com auditoria da carga | NestJS, Prisma, TypeScript, SQLite | [travessia](https://github.com/edsoncantuaria/travessia) | em breve |
+
+### Aplicativos e ferramentas de desktop
+
+| Projeto | O que é | Stack | Código | Demo |
+|---|---|---|---|---|
+| **Ticktape** | Apontador de horas para desktop, local-first, com linha de comando | Rust, iced, SQLite | [ticktape](https://github.com/edsoncantuaria/ticktape) | em breve |
+| **Fairshare** | Rateio de despesas de viagem com o menor número de transferências | React Native (Expo), TypeScript | [fairshare](https://github.com/edsoncantuaria/fairshare) | em breve |
+| **Portaria** | Check-in de eventos por QR Code, que funciona sem internet | Kotlin, Jetpack Compose, Android | [portaria](https://github.com/edsoncantuaria/portaria) | em breve |
+| **Probe** | Cliente HTTP para desktop: importa cURL, Postman e OpenAPI | Rust, iced | [probe](https://github.com/edsoncantuaria/probe) | em breve |
+
+## Produtos comerciais
+
+Código fechado, desenvolvido e entregue de ponta a ponta para clientes.
 
 | Produto | O que é | Como é construído |
 |---|---|---|
-| **[AestheticFlow](https://agendaf.com.br)** | PWA de gestão para profissionais de estética: agendamento sem fricção para o cliente final (sem app, sem cadastro), financeiro, estoque e retenção com IA para o profissional. Sincronização offline. | Node.js/TypeScript full-stack (backend + frontend + app mobile), PWA, integração WhatsApp, CI próprio. |
-| **Gileade** | Extração e migração fiel de dados legados de Microsoft Access para clientes corporativos, com exportador CLI e trilha de auditoria. | TypeScript, testes e2e, Docker. |
-| **Controle Parental** *(em desenvolvimento)* | App de controle parental multiplataforma: monitoramento, bloqueio de conteúdo e painel para os pais em tempo real. | Monorepo Turborepo — Android nativo (Kotlin), backend Node/Prisma, dashboard Next.js, app Expo. |
+| **[AestheticFlow](https://agendaf.com.br)** | PWA de gestão para profissionais de estética: agendamento sem fricção para o cliente final (sem app, sem cadastro), financeiro, estoque e retenção para o profissional. Sincronização offline. Em produção, com clientes reais. | Back-end e front-end em Node.js e TypeScript, PWA, app mobile em Flutter, CI próprio; integração com WhatsApp, Mercado Pago e Stripe. |
+| **Gileade** | Extração e migração fiel de dados legados de Microsoft Access para clientes corporativos, com exportador por linha de comando e trilha de auditoria. | TypeScript, testes de ponta a ponta, Docker. |
+| **Controle Parental** *(em desenvolvimento)* | App de controle parental multiplataforma: monitoramento, bloqueio de conteúdo e painel para os pais em tempo real. | Monorepo com Turborepo: Android nativo (Kotlin), back-end Node com Prisma, painel em Next.js e app em Expo. |
 
-<br/>
+## edsondev.com.br
 
-## 🎲 Universo RPG
+O **[edsondev.com.br](https://edsondev.com.br)** é o meu site: conta o que eu entrego, mostra o que está em
+produção e é a porta de contato, em português e em inglês.
 
-Sou Mestre de D&D e boa parte dos meus projetos pessoais nasce direto da mesa —
-ferramentas que eu mesmo uso pra mestrar.
+A vitrine dos projetos vai morar lá. Cada projeto vai ter um cartão (descrição, stack, repositório e captura de
+tela) e uma demonstração pública, sem login, em um subdomínio próprio no formato `<projeto>.edsondev.com.br`,
+rodando na minha própria infraestrutura (Cloudflare e um servidor Linux com Docker). Isso ainda está sendo montado:
+enquanto as demonstrações não entram no ar, o jeito mais rápido de ver cada produto é o GIF no topo do README do
+repositório. O código do site é privado por enquanto: em breve.
 
-| Projeto | Descrição |
+## Em construção / próximos
+
+- **Rola20** ([código](https://github.com/edsoncantuaria/vtt-edson)): mesa virtual de RPG para D&D 5e (edição
+  2014) com sistemas modulares. Tem mapa com visão dinâmica, fichas ligadas ao token, dados autoritativos, combate,
+  compêndio nativo e preparação de campanha. O servidor é Fastify com WebSocket e PostgreSQL, a mesa é React com
+  PixiJS e há um app mobile em Flutter.
+- **waitup**: ferramenta pequena em Rust que espera uma porta TCP ou uma URL ficar pronta, para usar em Docker
+  Compose, CI e scripts de deploy. Repositório privado por enquanto: em breve.
+- **Controle Parental**: em desenvolvimento (veja acima).
+- Mais por vir.
+
+## Universo RPG
+
+Sou Mestre de D&D e várias das minhas ferramentas pessoais nasceram para serem usadas na mesa.
+
+| Projeto | O que é |
 |---|---|
-| **[dndai](https://github.com/edsoncantuaria/dndai)** | RPG solo com Mestre de IA generativa (Gemini): narra, gerencia combate tático, gera imagens e narra por voz. Next.js + Fastify/PostgreSQL/Temporal. |
-| **[mestreAju](https://github.com/edsoncantuaria/mestreAju)** | Copiloto para quem mestra de verdade: gestão de NPCs, facções e locais, cálculo de XP de encontro, integração com Roll20. Next.js + Genkit. |
-| **[vtt-edson](https://github.com/edsoncantuaria/vtt-edson)** | Mesa virtual de RPG em tempo real. Backend Laravel/PHP + frontend React/Pixi.js. |
-| **[wonderful-pascal](https://github.com/edsoncantuaria/wonderful-pascal)** | Outra mesa virtual de RPG, stack Node.js/TypeScript. |
-
-<br/>
-
-## 🛠️ Ferramentas & produtos pessoais
-
-| Projeto | Descrição |
-|---|---|
-| **[thor](https://github.com/edsoncantuaria/thor)** | Workspace desktop multi-agente (Tauri): roda Claude Code, Codex, Copilot e shells lado a lado. O projeto mais maduro do perfil — CI com 4 workflows, testes unitários e e2e. |
-| **[spotlight](https://github.com/edsoncantuaria/spotlight)** | Launcher estilo Raycast/Spotlight para Linux (Rust + Tauri), com releases publicados (.deb/.AppImage). |
-| **[termo-online](https://github.com/edsoncantuaria/termo-online)** | Jogo de palavras em português, modo ranqueado e salas em tempo real. Python, CI, testes e2e. |
-| **[iamlive](https://github.com/edsoncantuaria/iamlive)** | Check-in de segurança pessoal: alerta automático via WhatsApp se o prazo expira. Expo + Node.js. |
+| **[dndai](https://github.com/edsoncantuaria/dndai)** | RPG solo com Mestre de IA generativa: narra, gerencia o combate tático, gera imagens e narra por voz. |
+| **[mestreAju](https://github.com/edsoncantuaria/mestreAju)** | Assistente de mestre para campanhas de mundo aberto em D&D 5e: NPCs, locais e cálculo de dificuldade e XP de encontro. |
+| **[wonderful-pascal](https://github.com/edsoncantuaria/wonderful-pascal)** | Mesa virtual de RPG em Node.js e TypeScript. |
 
 <details>
-<summary><b>Outros projetos públicos</b></summary>
+<summary><b>Também no GitHub</b></summary>
+
 <br/>
 
-- **[dexpesas](https://github.com/edsoncantuaria/dexpesas)** — Gestão financeira pessoal e familiar gamificada (Next.js).
-- **[HexaMind](https://github.com/edsoncantuaria/HexaMind)** — App de xadrez com motor de análise em tempo real via WebSocket (Next.js).
-- **[coup-online](https://github.com/edsoncantuaria/coup-online)** — Implementação online do jogo de cartas Coup, client/server com testes.
+- **[spotlight](https://github.com/edsoncantuaria/spotlight)** — Launcher estilo Raycast para Linux: busca
+  universal, área de transferência, extensões e bandeja do sistema, com pacotes `.deb` e `.AppImage` nas releases.
+- **[thor](https://github.com/edsoncantuaria/thor)** — Workspace de desktop, local-first, para agentes de código e
+  terminais lado a lado, com integração contínua e testes unitários e de ponta a ponta.
+- **[iamlive](https://github.com/edsoncantuaria/iamlive)** — Check-in de segurança para quem mora sozinho: se o
+  prazo expira, o servidor envia um aviso aos contatos de confiança pelo WhatsApp. Expo e Node.js.
+- **[termo-online](https://github.com/edsoncantuaria/termo-online)** — Jogo de palavras em português com palavra do
+  dia e modos sociais.
+- **[dexpesas](https://github.com/edsoncantuaria/dexpesas)** — Gestão financeira pessoal e familiar gamificada.
+- **[HexaMind](https://github.com/edsoncantuaria/HexaMind)** — App de xadrez com motor de análise em tempo real via
+  WebSocket.
+- **[coup-online](https://github.com/edsoncantuaria/coup-online)** — O jogo de cartas Coup jogado online, com
+  cliente e servidor testados.
 
 </details>
 
-<br/>
+## Experiência
 
-<div align="center">
+**Freelancer e produtos próprios** *(há cerca de 3 anos)* — Sistemas completos, próprios e sob encomenda, do modelo
+do banco ao deploy: AestheticFlow, Gileade e os produtos da vitrine.
 
-### 📫 Contato
+**Illimitar — Dev e QA** *(experiência anterior)* — Features e automações para os sistemas legados em PHP do ERP de
+varejo de moda da empresa, para onde fui depois de passar pelo suporte técnico. Entre as entregas:
 
-[![LinkedIn](https://img.shields.io/badge/-Edson%20Cantuaria-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edson-cantuaria)
-[![Email](https://img.shields.io/badge/-edsoncantuaria%40outlook.com-6b21a8?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:edsoncantuaria@outlook.com)
+- CI/CD e automação do fluxo de desenvolvimento, com revisão automatizada de pull requests
+- Sistema de atendimento ao cliente integrado ao WhatsApp
+- Integração com Jira para abrir e acompanhar tarefas
+- Correções e manutenção dos sistemas legados
 
-</div>
+## Conquistas Google Developer
+
+<a href="https://developers.google.com/profile/badges/codelabs/first-codelab"><img src="https://developers.google.com/static/profile/badges/codelabs/first-codelab/badge.svg" width="80" alt="Google Developer: codelab concluído" /></a>
+<a href="https://developers.google.com/profile/badges/community/get-certified"><img src="https://developers.google.com/static/profile/badges/community/get-certified/badge.svg" width="80" alt="Google Developer: GEAR Get Certified" /></a>
+<a href="https://developers.google.com/profile/badges/community/gear"><img src="https://developers.google.com/static/profile/badges/community/gear/badge.svg" width="80" alt="Google Developer: badge GEAR" /></a>
+
+## Vamos conversar sobre o seu projeto?
+
+Se o seu negócio precisa de um sistema, um aplicativo, uma cobrança ou uma automação, me escreva.
+
+- **Site:** [edsondev.com.br](https://edsondev.com.br)
+- **E-mail:** [edsoncantuaria@outlook.com](mailto:edsoncantuaria@outlook.com)
+- **LinkedIn:** [Edson Cantuaria](https://www.linkedin.com/in/edson-cantuaria)
