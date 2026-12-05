@@ -74,23 +74,21 @@ Nas horas vagas sou Mestre de D&D, e boa parte dos meus projetos pessoais nasceu
 |---|---|---|
 | **Sistema web sob medida** | Painel de gestão, SaaS ou PWA com login, cadastro, relatório e exportação, pronto para usar no navegador e no celular | P.O.S., Quita, Brio, Comandê, Bancada, Zelo e Dia 20 (código público) e AestheticFlow (em produção) |
 | **Aplicativo** | Android nativo em Kotlin, app multiplataforma em React Native ou Flutter, e desktop em Rust | Portaria, Fairshare, Ticktape e Probe |
-| **Integração de pagamento** | Pix por QR Code, cartão, maquininha, boleto e assinatura, com webhook assinado e conferência do valor que chegou | Mercado Pago e Stripe no AestheticFlow (em produção); Pix no Quita e no P.O.S.; boleto via Asaas no Brio |
+| **Integração de pagamento** | Pix por QR Code, cartão, maquininha, boleto e assinatura, com webhook assinado e conferência do valor que chegou | Mercado Pago e Stripe no AestheticFlow (em produção); Pix no Quita e no P.O.S.; Asaas no Brio (integração implementada e coberta por testes) |
 | **Automação e integração** | WhatsApp, API REST documentada em OpenAPI, webhook assinado, rotina agendada e leitura de extrato, XML de NF-e e banco Access | Hookline, iamlive, Travessia, Dia 20, Quita, P.O.S. e AestheticFlow (WhatsApp) |
 | **Migração de dado legado** | Leitura de banco Microsoft Access antigo, carga validada e trilha de auditoria do que entrou e do que foi rejeitado | Travessia e Gileade |
 | **Entrega de ponta a ponta** | Modelagem do banco, back-end, front-end e testes automatizados, com integração contínua e documentação | Todos os projetos da vitrine |
 
-No Quita e no P.O.S. a chave Pix é fictícia e nenhum dinheiro real se move: são demonstrações. No Brio, o Asaas
-está implementado e coberto por testes; a emissão contra o ambiente do Asaas ainda não foi validada. O pagamento em
-produção está no AestheticFlow.
+No Quita e no P.O.S. a chave Pix é fictícia e nenhum dinheiro real se move: são demonstrações. No Brio, a
+integração com o Asaas está implementada e coberta por testes. O pagamento em produção está no AestheticFlow.
 
 ## Vitrine de projetos
 
 Cada projeto abaixo é um produto que roda de ponta a ponta, com o código público e um README que explica o produto
 e mostra o que ele valida. As demonstrações vão entrar no ar uma a uma, em um subdomínio próprio para cada projeto
-(`<projeto>.edsondev.com.br`), e serão anunciadas em [edsondev.com.br](https://edsondev.com.br). **Hoje nenhuma
-está no ar: onde está escrito "em breve" ainda não existe link.** Para ver cada produto antes de abrir o código: o
-README de P.O.S., Brio, Zelo, Dia 20, Comandê, Hookline, Fairshare, Portaria e Probe traz um GIF de prévia, e o de
-Bancada e Travessia traz uma captura de tela.
+(`<projeto>.edsondev.com.br`), e serão anunciadas em [edsondev.com.br](https://edsondev.com.br). Para ver cada
+produto antes de abrir o código: o README de P.O.S., Brio, Zelo, Dia 20, Comandê, Hookline, Fairshare, Portaria e
+Probe traz um GIF de prévia, e o de Bancada e Travessia traz uma captura de tela.
 
 ### Sistemas web
 
@@ -110,10 +108,10 @@ Bancada e Travessia traz uma captura de tela.
 
 | Projeto | O que é | Stack | Código | Demo |
 |---|---|---|---|---|
-| **Ticktape** | Apontador de horas para desktop, local-first, com linha de comando | Rust, iced, SQLite | [ticktape](https://github.com/edsoncantuaria/ticktape) | em breve |
-| **Fairshare** | Rateio de despesas de viagem com o menor número de transferências | React Native (Expo), TypeScript | [fairshare](https://github.com/edsoncantuaria/fairshare) | em breve |
-| **Portaria** | Check-in de eventos por QR Code, que funciona sem internet | Kotlin, Jetpack Compose, Android | [portaria](https://github.com/edsoncantuaria/portaria) | em breve |
-| **Probe** | Cliente HTTP para desktop: importa cURL, Postman e OpenAPI | Rust, iced | [probe](https://github.com/edsoncantuaria/probe) | em breve |
+| **Ticktape** | Apontador de horas para desktop, local-first, com linha de comando | Rust, iced, SQLite | [ticktape](https://github.com/edsoncantuaria/ticktape) | código no repositório |
+| **Fairshare** | Rateio de despesas de viagem com o menor número de transferências | React Native (Expo), TypeScript | [fairshare](https://github.com/edsoncantuaria/fairshare) | GIF no README |
+| **Portaria** | Check-in de eventos por QR Code, que funciona sem internet | Kotlin, Jetpack Compose, Android | [portaria](https://github.com/edsoncantuaria/portaria) | GIF no README |
+| **Probe** | Cliente HTTP para desktop: importa cURL, Postman e OpenAPI | Rust, iced | [probe](https://github.com/edsoncantuaria/probe) | GIF no README |
 
 ## Produtos comerciais
 
@@ -132,9 +130,8 @@ produção e é a porta de contato, em português e em inglês.
 
 A vitrine dos projetos vai morar lá. Cada projeto vai ter um cartão (descrição, stack, repositório e captura de
 tela) e uma demonstração pública, sem login, em um subdomínio próprio no formato `<projeto>.edsondev.com.br`,
-rodando na minha própria infraestrutura (Cloudflare e um servidor Linux com Docker). Isso ainda está sendo montado:
-enquanto as demonstrações não entram no ar, cada produto é apresentado no README do seu repositório. O código do
-site ainda é privado.
+rodando na minha própria infraestrutura (Cloudflare e um servidor Linux com Docker). O código do site ainda é
+privado.
 
 ## Em construção / próximos
 
@@ -178,6 +175,10 @@ Sou Mestre de D&D e várias das minhas ferramentas pessoais nasceram para serem 
 </details>
 
 ## Experiência
+
+**Controllab — Desenvolvedor de Software Pleno** *(2026 – atual)* — Desenvolvimento e sustentação full-stack de
+sistemas corporativos, APIs e interfaces web: módulos em PHP e React/TypeScript, integrações REST e SOAP/XML,
+entrega em Docker/Linux.
 
 **Freelancer e produtos próprios** *(há cerca de 3 anos)* — Sistemas completos, próprios e sob encomenda, do modelo do
 banco ao deploy: AestheticFlow, Gileade e os produtos da vitrine.
