@@ -177,7 +177,7 @@ Sou Mestre de D&D e várias das minhas ferramentas pessoais nasceram para serem 
 ## Experiência
 
 **Controllab — Desenvolvedor de Software Pleno** *(2026 – atual)* — Desenvolvimento e sustentação full-stack de
-sistemas corporativos, APIs e interfaces web: módulos em PHP e React/TypeScript, integrações REST e SOAP/XML,
+sistemas corporativos, APIs e interfaces web: módulos em Java, PHP e React/TypeScript, integrações REST e SOAP/XML,
 entrega em Docker/Linux.
 
 **Freelancer e produtos próprios** *(há cerca de 3 anos)* — Sistemas completos, próprios e sob encomenda, do modelo do
