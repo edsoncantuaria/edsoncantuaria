@@ -30,7 +30,7 @@ começo ao fim. Você explica o problema e eu entrego funcionando.**
 
 <br/>
 
-**In short:** I'm Edson, a full-stack developer freelancing since 2025. I design, build and run complete products
+**In short:** I'm Edson, a full-stack developer freelancing for about three years. I design, build and run complete products
 for small businesses and teams: web systems, Android and desktop apps, payment integrations and automations, from
 database to deploy, with automated tests. You explain the problem; I deliver it working. How I work: a simple
 agreement up front, delivery in stages, code with tests. Contact: [edsondev.com.br](https://edsondev.com.br) or
@@ -48,7 +48,7 @@ production, and the showcase below has one working example for each kind of job.
 
 ## Quem eu sou
 
-Sou desenvolvedor full-stack e trabalho como freelancer desde 2025, construindo produtos próprios e sistemas sob
+Sou desenvolvedor full-stack e trabalho como freelancer há cerca de 3 anos, construindo produtos próprios e sistemas sob
 encomenda. Antes disso, passei pelo suporte técnico e, depois, pelo desenvolvimento e QA do ERP de varejo de uma
 empresa, em PHP.
 
@@ -179,7 +179,7 @@ Sou Mestre de D&D e várias das minhas ferramentas pessoais nasceram para serem 
 
 ## Experiência
 
-**Freelancer e produtos próprios** *(desde 2025)* — Sistemas completos, próprios e sob encomenda, do modelo do
+**Freelancer e produtos próprios** *(há cerca de 3 anos)* — Sistemas completos, próprios e sob encomenda, do modelo do
 banco ao deploy: AestheticFlow, Gileade e os produtos da vitrine.
 
 **Illimitar — Dev e QA** *(experiência anterior)* — Features e automações para os sistemas legados em PHP do ERP de
