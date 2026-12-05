@@ -8,7 +8,10 @@
 
 ### Desenvolvedor full-stack · Mestre de D&D
 
-**Sistema web no ar, aplicativo, cobrança e automação para pequenos negócios e empresas: eu construo de ponta a ponta, do banco ao deploy, com teste.**
+**Eu construo o sistema que o seu negócio usa todo dia — painel de gestão, aplicativo, cobrança e automação — do
+começo ao fim. Você explica o problema e eu entrego funcionando.**
+
+**Para pequenos negócios e empresas que precisam de software feito sob medida.**
 
 [![Site](https://img.shields.io/badge/edsondev.com.br-6b21a8?style=flat-square)](https://edsondev.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Edson%20Cantuaria-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edson-cantuaria)
@@ -16,22 +19,38 @@
 
 <br/>
 
-**Vamos conversar sobre o seu projeto?** Entre em **[edsondev.com.br](https://edsondev.com.br)**
+**Como eu trabalho:** combinado simples · entrega por etapas · código e testes
+
+<br/>
+
+**Vamos conversar sobre o seu projeto?** Me escreva pelo **[edsondev.com.br](https://edsondev.com.br)** ou por
+**[edsoncantuaria@outlook.com](mailto:edsoncantuaria@outlook.com)**.
 
 </div>
 
 <br/>
 
-**In short:** Full-stack developer, freelancing for about three years. I design, build and run complete products
+**In short:** I'm Edson, a full-stack developer freelancing since 2025. I design, build and run complete products
 for small businesses and teams: web systems, Android and desktop apps, payment integrations and automations, from
-database to deploy, with automated tests. My commercial product AestheticFlow runs in production, and the showcase
-below has one working example for each kind of job. Dungeon Master in my spare time.
+database to deploy, with automated tests. You explain the problem; I deliver it working. How I work: a simple
+agreement up front, delivery in stages, code with tests. Contact: [edsondev.com.br](https://edsondev.com.br) or
+[edsoncantuaria@outlook.com](mailto:edsoncantuaria@outlook.com). My commercial product AestheticFlow runs in
+production, and the showcase below has one working example for each kind of job. Dungeon Master in my spare time.
+
+## Como eu trabalho
+
+- **Combinado simples.** Antes de eu começar, a gente combina o que vai ser entregue. Você sabe o que vai receber e
+  eu sei o que preciso construir.
+- **Entrega por etapas.** Você recebe o trabalho em partes e acompanha cada uma, em vez de esperar tudo pronto só no
+  final.
+- **Código e testes.** O que eu entrego vem com código e teste automatizado. Nos repositórios desta página, cada
+  README explica como rodar e o que está validado: dá para conferir o meu jeito de trabalhar antes de me contratar.
 
 ## Quem eu sou
 
-Sou desenvolvedor full-stack e trabalho como freelancer há cerca de 3 anos, construindo produtos próprios e
-sistemas sob encomenda. Antes disso, passei pelo suporte técnico e pelo desenvolvimento e QA do ERP de varejo de
-uma empresa, em PHP.
+Sou desenvolvedor full-stack e trabalho como freelancer desde 2025, construindo produtos próprios e sistemas sob
+encomenda. Antes disso, passei pelo suporte técnico e, depois, pelo desenvolvimento e QA do ERP de varejo de uma
+empresa, em PHP.
 
 O que eu gosto de construir é sistema de uso real: aquele que o dono do negócio abre todo dia para trabalhar.
 Cada projeto da vitrine abaixo nasceu de uma rotina concreta (cobrar, passar o caixa, abrir uma ordem de serviço,
@@ -66,19 +85,20 @@ produção está no AestheticFlow.
 
 ## Vitrine de projetos
 
-Cada projeto abaixo é um produto que roda de ponta a ponta, com o código público e um README que mostra o que ele
-valida. As demonstrações vão entrar no ar uma a uma, em um subdomínio próprio para cada projeto
+Cada projeto abaixo é um produto que roda de ponta a ponta, com o código público e um README que explica o produto
+e mostra o que ele valida. As demonstrações vão entrar no ar uma a uma, em um subdomínio próprio para cada projeto
 (`<projeto>.edsondev.com.br`), e serão anunciadas em [edsondev.com.br](https://edsondev.com.br). **Hoje nenhuma
-está no ar: onde está escrito "em breve" ainda não existe link.** Até lá, o GIF e as capturas de tela ficam no
-README de cada repositório.
+está no ar: onde está escrito "em breve" ainda não existe link.** Para ver cada produto antes de abrir o código: o
+README de P.O.S., Brio, Zelo, Dia 20, Comandê, Hookline, Fairshare, Portaria e Probe traz um GIF de prévia, e o de
+Bancada e Travessia traz uma captura de tela.
 
 ### Sistemas web
 
 | Projeto | O que é | Stack | Código | Demo |
 |---|---|---|---|---|
-| **P.O.S.** | Caixa, venda rápida, estoque e recibo para loja pequena, com fila offline | Laravel 13, PHP, SQLite | [caixa-pdv](https://github.com/edsoncantuaria/caixa-pdv) | em breve |
-| **Quita** | Cobrança Pix com QR Code e conferência do valor que chegou, para MEI e autônomo | Laravel 13, PHP, SQLite | [cobranca-pix](https://github.com/edsoncantuaria/cobranca-pix) | em breve |
-| **Brio** | Proposta comercial com link público, PDF A4, assinatura e cobrança por boleto | Next.js 16, React, TypeScript, SQLite | [proposta-pdf](https://github.com/edsoncantuaria/proposta-pdf) | em breve |
+| **P.O.S.** | Caixa, venda rápida, estoque e recibo para loja pequena, com fila offline | Laravel 13, PHP, SQLite | [caixa-pdv](https://github.com/edsoncantuaria/caixa-pdv/tree/work) | em breve |
+| **Quita** | Cobrança Pix com QR Code e conferência do valor que chegou, para MEI e autônomo | Laravel 13, PHP, SQLite | [cobranca-pix](https://github.com/edsoncantuaria/cobranca-pix/tree/quita-v1) | em breve |
+| **Brio** | Proposta comercial com link público, PDF A4, assinatura e cobrança por boleto | Next.js 16, React, TypeScript, SQLite | [proposta-pdf](https://github.com/edsoncantuaria/proposta-pdf/tree/work) | em breve |
 | **Comandê** | Cardápio por QR Code e cozinha ao vivo, para lanchonete, padaria e food truck | Fastify, WebSocket, React, TypeScript | [comande](https://github.com/edsoncantuaria/comande) | em breve |
 | **Bancada** | Ordens de serviço para assistência técnica, com orçamento aprovado por link | Laravel 13, PHP, SQLite | [bancada](https://github.com/edsoncantuaria/bancada) | em breve |
 | **Zelo** | Controle de aluguéis para locador pessoa física, com recibo em PDF | Laravel 13, PHP, SQLite | [zelo](https://github.com/edsoncantuaria/zelo) | em breve |
@@ -97,7 +117,7 @@ README de cada repositório.
 
 ## Produtos comerciais
 
-Código fechado, desenvolvido e entregue de ponta a ponta para clientes.
+Código fechado, construído por mim de ponta a ponta.
 
 | Produto | O que é | Como é construído |
 |---|---|---|
@@ -113,17 +133,16 @@ produção e é a porta de contato, em português e em inglês.
 A vitrine dos projetos vai morar lá. Cada projeto vai ter um cartão (descrição, stack, repositório e captura de
 tela) e uma demonstração pública, sem login, em um subdomínio próprio no formato `<projeto>.edsondev.com.br`,
 rodando na minha própria infraestrutura (Cloudflare e um servidor Linux com Docker). Isso ainda está sendo montado:
-enquanto as demonstrações não entram no ar, o jeito mais rápido de ver cada produto é o GIF no topo do README do
-repositório. O código do site é privado por enquanto: em breve.
+enquanto as demonstrações não entram no ar, cada produto é apresentado no README do seu repositório. O código do
+site ainda é privado.
 
 ## Em construção / próximos
 
-- **Rola20** ([código](https://github.com/edsoncantuaria/vtt-edson)): mesa virtual de RPG para D&D 5e (edição
-  2014) com sistemas modulares. Tem mapa com visão dinâmica, fichas ligadas ao token, dados autoritativos, combate,
-  compêndio nativo e preparação de campanha. O servidor é Fastify com WebSocket e PostgreSQL, a mesa é React com
-  PixiJS e há um app mobile em Flutter.
+- **Rola20** (código público em breve): mesa virtual de RPG para D&D 5e (edição 2014) com sistemas modulares. Tem
+  mapa com visão dinâmica, fichas ligadas ao token, dados autoritativos, combate, compêndio nativo e preparação de
+  campanha. O servidor é Fastify com WebSocket e PostgreSQL, a mesa é React com PixiJS e há um app mobile em Flutter.
 - **waitup**: ferramenta pequena em Rust que espera uma porta TCP ou uma URL ficar pronta, para usar em Docker
-  Compose, CI e scripts de deploy. Repositório privado por enquanto: em breve.
+  Compose, CI e scripts de deploy. O repositório ainda é privado.
 - **Controle Parental**: em desenvolvimento (veja acima).
 - Mais por vir.
 
@@ -160,8 +179,8 @@ Sou Mestre de D&D e várias das minhas ferramentas pessoais nasceram para serem 
 
 ## Experiência
 
-**Freelancer e produtos próprios** *(há cerca de 3 anos)* — Sistemas completos, próprios e sob encomenda, do modelo
-do banco ao deploy: AestheticFlow, Gileade e os produtos da vitrine.
+**Freelancer e produtos próprios** *(desde 2025)* — Sistemas completos, próprios e sob encomenda, do modelo do
+banco ao deploy: AestheticFlow, Gileade e os produtos da vitrine.
 
 **Illimitar — Dev e QA** *(experiência anterior)* — Features e automações para os sistemas legados em PHP do ERP de
 varejo de moda da empresa, para onde fui depois de passar pelo suporte técnico. Entre as entregas:
@@ -179,7 +198,8 @@ varejo de moda da empresa, para onde fui depois de passar pelo suporte técnico.
 
 ## Vamos conversar sobre o seu projeto?
 
-Se o seu negócio precisa de um sistema, um aplicativo, uma cobrança ou uma automação, me escreva.
+Se o seu negócio precisa de um sistema, um aplicativo, uma cobrança ou uma automação, me escreva. Se ainda não souber
+descrever o projeto, me conte o problema: o combinado a gente monta juntos.
 
 - **Site:** [edsondev.com.br](https://edsondev.com.br)
 - **E-mail:** [edsoncantuaria@outlook.com](mailto:edsoncantuaria@outlook.com)

@@ -40,14 +40,19 @@ O que não aparece em nenhuma dessas fontes está marcado como **não informado*
 ## 2. Achados que pedem ação
 
 1. **`cobranca-pix` mostra a cara errada no GitHub.** A branch padrão é `main` (`b8cea42`, 2026-12-04), onde o
-   README ainda é o padrão do Laravel e `docs/assets/preview.gif` não existe (raw devolve 404). O Quita de
-   verdade, com README, GIF e capturas, está em `quita-v1`. O selo de CI do README aponta para
-   `edsoncantuaria/quita/actions`, repositório que não existe (404).
+   README é uma versão antiga do Quita (81 linhas, só em português, sem GIF) e `docs/assets/preview.gif` não existe
+   (raw devolve 404). O Quita de verdade, com README em inglês e português, GIF e capturas, está em `quita-v1`. O selo
+   de CI do README aponta para `edsoncantuaria/quita/actions`, repositório que não existe (404). **Como o README do
+   perfil trata isso:** o link da coluna "Código" aponta direto para
+   https://github.com/edsoncantuaria/cobranca-pix/tree/quita-v1 (200), não para a raiz do repositório.
 2. **`caixa-pdv` e `proposta-pdf` têm a branch padrão atrasada.** No GitHub a padrão é `main` (P.O.S. `ef600cc`,
    Brio `f68ce72`, ambos de 2026-12-04); o código mais novo, com o GIF, está em `work` (raw do GIF dá 404 em `main`).
+   **Como o README do perfil trata isso:** os dois links da coluna "Código" apontam para `/tree/work` de cada
+   repositório (ambos 200), não para a raiz.
 3. **`vtt-edson` tem código novo fora do GitHub.** O `main` local (`b72ea22`) está 311 commits à frente de
    `origin/main` (`64c0c1c`, 2026-09-26) e ainda há 4 arquivos modificados sem commit. O que o GitHub mostra hoje
-   é a versão de setembro.
+   é a versão de setembro. **Por isso o README do perfil não linka o `vtt-edson`:** o Rola20 aparece na seção "Em
+   construção" com a descrição da versão local e a nota "código público em breve". O link só entra depois do push.
 4. **`GET /health` só existe no P.O.S. e no Brio.** Comandê e Hookline respondem em `/api/health`; Zelo, Dia 20,
    Quita, Bancada, Travessia e Rola20 não têm rota de saúde. O padrão pede `/health` em todo serviço.
 5. **`deploy/` pronto só no P.O.S. e no Brio** (compose com limites, exemplo de ingress e README de 5 linhas).
@@ -133,7 +138,8 @@ O que não aparece em nenhuma dessas fontes está marcado como **não informado*
 - **Código mais novo:** `quita-v1` = `origin/quita-v1` em `a915895` (2026-12-05). `origin/main` (`b8cea42`,
   2026-12-04) está contido em `quita-v1` e é a branch padrão no GitHub; o `main` local (`bf6cba7`) está atrás de
   `origin/main`.
-- **Visibilidade:** pública — https://github.com/edsoncantuaria/cobranca-pix
+- **Visibilidade:** pública — https://github.com/edsoncantuaria/cobranca-pix (o README do perfil linka
+  https://github.com/edsoncantuaria/cobranca-pix/tree/quita-v1)
 - **Para rodar a demo:**
   - Banco: SQLite (`/data/database.sqlite` no container, volume `/data`).
   - Dockerfile: multi-stage (assets em `node:24-alpine`, vendor no `composer:2`, runtime `php:8.4-cli-alpine`);
@@ -168,7 +174,8 @@ O que não aparece em nenhuma dessas fontes está marcado como **não informado*
 - **Código mais novo:** `main` local = `origin/work` em `9abb595` (2026-12-05). As outras branches
   (`origin/main` `ef600cc`, `origin/pos-landing-v2`, `origin/feat/nfe-cnpj`) estão contidas nela. A branch padrão
   no GitHub é `main`, uma versão atrás.
-- **Visibilidade:** pública — https://github.com/edsoncantuaria/caixa-pdv
+- **Visibilidade:** pública — https://github.com/edsoncantuaria/caixa-pdv (o README do perfil linka
+  https://github.com/edsoncantuaria/caixa-pdv/tree/work)
 - **Para rodar a demo:**
   - Banco: SQLite (`/data/database.sqlite`, volume `pos_data`).
   - Dockerfile: multi-stage (assets, vendor, runtime `php:8.4-cli-alpine`); roda com `php -S 0.0.0.0:8000`.
@@ -200,7 +207,8 @@ O que não aparece em nenhuma dessas fontes está marcado como **não informado*
 - **Código mais novo:** `main` = `work` = `origin/work` em `57b5a6c` (2026-12-05). A branch padrão no GitHub é
   `main` (`f68ce72`, 2026-12-04), uma versão atrás. `origin/brio-landing-v2` (`1b6cf7a`) tem 1 commit fora de
   `work`.
-- **Visibilidade:** pública — https://github.com/edsoncantuaria/proposta-pdf
+- **Visibilidade:** pública — https://github.com/edsoncantuaria/proposta-pdf (o README do perfil linka
+  https://github.com/edsoncantuaria/proposta-pdf/tree/work)
 - **Para rodar a demo:**
   - Banco: SQLite em `/data/brio.db` (volume `brio-data`).
   - Dockerfile: multi-stage com build standalone do Next; sobe com
@@ -450,7 +458,8 @@ O que não aparece em nenhuma dessas fontes está marcado como **não informado*
 - **Código mais novo:** `main` local em `b72ea22` (2026-12-03), 311 commits à frente de `origin/main`
   (`64c0c1c`, 2026-09-26), sem push; 4 arquivos modificados esperando commit. A branch `wt/races` (`f49367b`,
   2026-12-04) tem 1 commit de teste fora do `main`. No GitHub a branch padrão é `main`, na versão de setembro.
-- **Visibilidade:** pública — https://github.com/edsoncantuaria/vtt-edson
+- **Visibilidade:** pública — https://github.com/edsoncantuaria/vtt-edson (não linkado no README do perfil
+  enquanto o código novo não subir)
 - **Para rodar a demo:**
   - Banco: PostgreSQL 16 (`pnpm db:up`, porta 5435, com serviço de backup `pg_dump` a cada 6 h).
   - Conteúdo: `pnpm content:fetch` clona o 5etools uma vez e `pnpm content:build` gera o compêndio.
@@ -533,23 +542,30 @@ O que não aparece em nenhuma dessas fontes está marcado como **não informado*
 
 Todos responderam 200 ao `curl -sI`, exceto onde indicado.
 
-| Projeto | Branch no GitHub | GIF `docs/assets/preview.gif` | Hero ou captura | OG |
-|---|---|---|---|---|
-| Zelo | `work` | 200 | `docs/screenshots/hero-wide.png` 200 | `public/og.png` 200 |
-| Dia 20 | `work` | 200 | `docs/screenshots/landing-light.png` 200 | `public/og.png` 200 |
-| Quita | `quita-v1` | 200 (404 em `main`) | `docs/screenshots/landing.png` 200 | `public/brand/og.png` 200 |
-| P.O.S. | `work` | 200 (404 em `main`) | `docs/screenshots/landing-desktop.png` 200 | `public/brand/og.png` 200 |
-| Brio | `work` | 200 (404 em `main`) | `docs/screenshots/hero.jpg` 200 | `public/og.png` 200 |
-| Comandê | `work` | 200 | `docs/screenshots/landing-1440.png` 200 | `src/web/public/og.png` 200 |
-| Bancada | `work` | 200 | `docs/screenshots/hero.png` 200 | `public/og.png` 200 |
-| Hookline | `work` | 200 | `docs/screenshots/hero.png` 200 | `src/web/public/og.png` 200 |
-| Travessia | `work` | 200 | `docs/screenshots/hero.png` 200 | `public/img/og.png` 200 |
-| Ticktape | `work` | 200 | `site/hero.png` 200 | `site/og.png` 200 |
-| Fairshare | `work` | 200 | `site/hero.png` 200 | `site/og.png` 200 |
-| Portaria | `work` | 200 | `site/result_valid.png` 200 | `site/og.png` 200 |
-| Probe | `work` | 200 | `site/blueprint.png` 200 | `site/og.png` 200 |
-| waitup | `work` | não existe | não existe | não existe |
-| Rola20 | `main` | não existe | `docs/playtest/ui/…` 404 (só no `main` local) | não existe |
+A última coluna diz se o `README.md` da branch exibe o GIF (conferido com `git show origin/<branch>:README.md`):
+o arquivo existir no repositório não quer dizer que o README o mostre. Só ela autoriza prometer GIF ou captura no
+README do perfil.
+
+| Projeto | Branch no GitHub | GIF `docs/assets/preview.gif` | Hero ou captura | OG | GIF no `README.md` |
+|---|---|---|---|---|---|
+| Zelo | `work` | 200 | `docs/screenshots/hero-wide.png` 200 | `public/og.png` 200 | sim |
+| Dia 20 | `work` | 200 | `docs/screenshots/landing-light.png` 200 | `public/og.png` 200 | sim |
+| Quita | `quita-v1` | 200 (404 em `main`) | `docs/screenshots/landing.png` 200 | `public/brand/og.png` 200 | não; só no `README.pt-BR.md` |
+| P.O.S. | `work` | 200 (404 em `main`) | `docs/screenshots/landing-desktop.png` 200 | `public/brand/og.png` 200 | sim |
+| Brio | `work` | 200 (404 em `main`) | `docs/screenshots/hero.jpg` 200 | `public/og.png` 200 | sim |
+| Comandê | `work` | 200 | `docs/screenshots/landing-1440.png` 200 | `src/web/public/og.png` 200 | sim |
+| Bancada | `work` | 200 | `docs/screenshots/hero.png` 200 | `public/og.png` 200 | não; só no `README.pt-BR.md` (o `README.md` mostra `hero.png`) |
+| Hookline | `work` | 200 | `docs/screenshots/hero.png` 200 | `src/web/public/og.png` 200 | sim |
+| Travessia | `work` | 200 | `docs/screenshots/hero.png` 200 | `public/img/og.png` 200 | não; só no `README.pt-BR.md` (o `README.md` mostra `hero.png`) |
+| Ticktape | `work` | 200 | `site/hero.png` 200 | `site/og.png` 200 | não (nenhum README exibe imagem) |
+| Fairshare | `work` | 200 | `site/hero.png` 200 | `site/og.png` 200 | sim |
+| Portaria | `work` | 200 | `site/result_valid.png` 200 | `site/og.png` 200 | sim |
+| Probe | `work` | 200 | `site/blueprint.png` 200 | `site/og.png` 200 | sim |
+| waitup | `work` | não existe | não existe | não existe | não se aplica |
+| Rola20 | `main` | não existe | `docs/playtest/ui/…` 404 (só no `main` local) | não existe | não se aplica |
 
 Página de cada repositório público (`https://github.com/edsoncantuaria/<repo>`): 200 nos 14 públicos; `waitup` e
 `edsondev-site` devolvem 404 sem login por serem privados.
+
+No README do perfil, a coluna "Código" aponta para `/tree/<branch>` em Quita, P.O.S. e Brio (200 nos três); nos
+outros projetos da vitrine aponta para a raiz, que já abre na branch padrão `work`.
