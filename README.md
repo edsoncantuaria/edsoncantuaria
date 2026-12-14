@@ -74,8 +74,8 @@ Full-stack product builder focused on **AI agents** and **complete, production-g
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=edsoncantuaria&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1B2E&amp;title_color=2DD4BF&amp;text_color=C9D4E3&amp;icon_color=38BDF8&amp;ring_color=2DD4BF" alt="GitHub stats for edsoncantuaria" height="180" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edsoncantuaria&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0B1B2E&amp;title_color=2DD4BF&amp;text_color=C9D4E3" alt="Most used languages for edsoncantuaria" height="180" />
+<img src="https://github-readme-stats.vercel.app/api?username=edsoncantuaria&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1B2E&amp;title_color=2DD4BF&amp;text_color=C9D4E3&amp;icon_color=38BDF8&amp;ring_color=2DD4BF&amp;disable_animations=true" alt="GitHub stats for edsoncantuaria" height="180" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edsoncantuaria&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0B1B2E&amp;title_color=2DD4BF&amp;text_color=C9D4E3&amp;disable_animations=true" alt="Most used languages for edsoncantuaria" height="180" />
 
 <br/>
 
