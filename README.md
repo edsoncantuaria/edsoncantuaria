@@ -95,17 +95,17 @@ Every system below has a case with real screens. All but one have public code, a
 
 <br />
 
-<p><a href="https://edsondev.com.br/cases/rodek">
+<p><a href="https://edsondev.com.br/cases/rotanow">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/work/rodek-dark-mobile.svg" />
-  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/work/rodek-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work/rodek-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/work/rodek-light.svg" />
-  <img src="assets/work/rodek-light.svg" width="100%" alt="Rodek. Live dispatch board and courier app for small delivery operations, with every order on the map." />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/work/rotanow-dark-mobile.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/work/rotanow-light-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/rotanow-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/work/rotanow-light.svg" />
+  <img src="assets/work/rotanow-light.svg" width="100%" alt="RotaNow. Logistics and distribution management with live fleet dispatch on a vector map, street routes, hubs, public tracking, proof of delivery and a driver app." />
 </picture>
 </a></p>
 
-**[Read the case](https://edsondev.com.br/cases/rodek)** &nbsp;·&nbsp; [Live demo](https://rodek.edsondev.com.br) &nbsp;·&nbsp; [Code](https://github.com/edsoncantuaria/rodek)<br /><sub>Flutter · MapLibre · Cloudflare Workers · Hono · WebSocket · TypeScript · Cloudflare D1 · Durable Objects</sub>
+**[Read the case](https://edsondev.com.br/cases/rotanow)** &nbsp;·&nbsp; [Code](https://github.com/edsoncantuaria/rota-now) &nbsp;·&nbsp; [Live demo](https://rotanow.edsondev.com.br) &nbsp;·&nbsp; [APK](https://downloads.edsondev.com.br/rotanow.apk)<br /><sub>React · TypeScript · Vite · Tailwind CSS · MapLibre · Flutter · Cloudflare Workers · Hono · WebSocket · Cloudflare D1 · Durable Objects</sub>
 
 <br />
 
@@ -173,13 +173,13 @@ Open a domain. The name leads to the case.
 <summary><b>Operations &amp; ERP/WMS</b> · 19 systems</summary>
 <br />
 
-<img src="assets/domains/operations.webp" width="100%" alt="Real screens: Rakvel, Vekaro, Orvik, Trunva, Rodek, Pevra, Bancada, Habora, Mirton, Kemora, Morvia, Lelko, Danvo, Doketo, Nubima, Bremilo, Ceruvi, Dia 20, Gralo" />
+<img src="assets/domains/operations.webp" width="100%" alt="Real screens: Rakvel, Vekaro, Orvik, Trunva, RotaNow, Pevra, Bancada, Habora, Mirton, Kemora, Morvia, Lelko, Danvo, Doketo, Nubima, Bremilo, Ceruvi, Dia 20, Gralo" />
 
 - **[Rakvel](https://edsondev.com.br/cases/rakvel)** · [Code](https://github.com/edsoncantuaria/rakvel)<br />Multi-warehouse WMS that follows the goods from the dock to the invoice: receiving, storage, picking, packing, dispatch and 3PL billing.
 - **[Vekaro](https://edsondev.com.br/cases/vekaro)** · [Code](https://github.com/edsoncantuaria/vekaro)<br />Repair shop management where one work order carries the vehicle, the approved quote, the parts and the payment.
 - **[Orvik](https://edsondev.com.br/cases/orvik)** · [Code](https://github.com/edsoncantuaria/orvik)<br />Field service orders that keep working without signal, from dispatch to signature and payment.
 - **[Trunva](https://edsondev.com.br/cases/trunva)** · [Live demo](https://trunva.edsondev.com.br) · [Code](https://github.com/edsoncantuaria/trunva)<br />Carrier operations with fleet, drivers, loads, trips, freight costs and margin in one place.
-- **[Rodek](https://edsondev.com.br/cases/rodek)** · [Live demo](https://rodek.edsondev.com.br) · [Code](https://github.com/edsoncantuaria/rodek)<br />Live dispatch board and courier app for small delivery operations, with every order on the map.
+- **[RotaNow](https://edsondev.com.br/cases/rotanow)** · [Code](https://github.com/edsoncantuaria/rota-now) · [Live demo](https://rotanow.edsondev.com.br) · [APK](https://downloads.edsondev.com.br/rotanow.apk)<br />Logistics and distribution management with live fleet dispatch on a vector map, street routes, hubs, public tracking, proof of delivery and a driver app.
 - **[Pevra](https://edsondev.com.br/cases/pevra)** · [Live demo](https://pevra.edsondev.com.br) · [Code](https://github.com/edsoncantuaria/pevra)<br />Equipment rental yard with a daily availability board, contracts, deposits and returns.
 - **[Bancada](https://edsondev.com.br/cases/bancada)** · [Live demo](https://bancada.edsondev.com.br) · [Code](https://github.com/edsoncantuaria/bancada)<br />Service orders for device repair shops, from intake checklist to final tests, with history per device.
 - **[Habora](https://edsondev.com.br/cases/habora)** · [Code](https://github.com/edsoncantuaria/habora)<br />Condominium management with dues, delinquency, assemblies, maintenance and front desk together.
